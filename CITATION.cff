@@ -2,41 +2,44 @@ cff-version: 1.2.0
 message: "If you use this work, please cite the paper below."
 title: "Machine Learning Models for Predicting Disability and Pain Following Lumbar Disc Herniation Surgery"
 authors:
-  - family-names: Berg
-    given-names: Bjørnar
-  - family-names: Gorosito
-    given-names: Martin A.
-  - family-names: Fjeld
-    given-names: Olaf
-  - family-names: Haugerud
-    given-names: Hårek
-  - family-names: Storheim
-    given-names: Kjersti
-  - family-names: Solberg
-    given-names: Tore K.
-  - family-names: Grotle
-    given-names: Margreth
+  - family-names: "Berg"
+    given-names: "Bjørnar"
+  - family-names: "Gorosito"
+    given-names: "Martin A."
+    orcid: "https://orcid.org/0009-0000-1613-7253"
+  - family-names: "Fjeld"
+    given-names: "Olaf"
+  - family-names: "Haugerud"
+    given-names: "Hårek"
+  - family-names: "Storheim"
+    given-names: "Kjersti"
+  - family-names: "Solberg"
+    given-names: "Tore K."
+  - family-names: "Grotle"
+    given-names: "Margreth"
+repository-code: "https://github.com/martingorosito/aidspine-lumbar-disc-surgery-prediction"
 preferred-citation:
   type: article
   title: "Machine Learning Models for Predicting Disability and Pain Following Lumbar Disc Herniation Surgery"
   authors:
-    - family-names: Berg
-      given-names: Bjørnar
-    - family-names: Gorosito
-      given-names: Martin A.
-    - family-names: Fjeld
-      given-names: Olaf
-    - family-names: Haugerud
-      given-names: Hårek
-    - family-names: Storheim
-      given-names: Kjersti
-    - family-names: Solberg
-      given-names: Tore K.
-    - family-names: Grotle
-      given-names: Margreth
+    - family-names: "Berg"
+      given-names: "Bjørnar"
+    - family-names: "Gorosito"
+      given-names: "Martin A."
+      orcid: "https://orcid.org/0009-0000-1613-7253"
+    - family-names: "Fjeld"
+      given-names: "Olaf"
+    - family-names: "Haugerud"
+      given-names: "Hårek"
+    - family-names: "Storheim"
+      given-names: "Kjersti"
+    - family-names: "Solberg"
+      given-names: "Tore K."
+    - family-names: "Grotle"
+      given-names: "Margreth"
   journal: "JAMA Network Open"
   volume: 7
   issue: 2
-  start: e2355024
+  start: "e2355024"
   year: 2024
-  doi: 10.1001/jamanetworkopen.2023.55024
+  doi: "10.1001/jamanetworkopen.2023.55024"
